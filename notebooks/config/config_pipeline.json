@@ -1,0 +1,54 @@
+{
+  "ANIOS": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "ANIOS_DISPONIBLES": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "TARGET": "pobreBin",
+  "SEED": 42,
+  "DEPARTAMENTO_FILTRO": 21,
+  "REGION_NOMBRE": "Puno",
+  "COLS_LEAKAGE": [
+    "INGHOG1D",
+    "INGHOG2D",
+    "GASHOG1D",
+    "GASHOG2D",
+    "LINEA",
+    "LD",
+    "PERCEPHO",
+    "ingreso_laboral",
+    "gasto_alim",
+    "ingreso_pc",
+    "gasto_alim_pc",
+    "ingreso_total_hogar",
+    "p524a1"
+  ],
+  "COLS_ID": [
+    "CONGLOME",
+    "VIVIENDA",
+    "HOGAR",
+    "id_hogar",
+    "UBIGEO"
+  ],
+  "COL_PESO": "FACTOR07",
+  "RUTA_BASE": "/home/ajimenez/pobreza/pobreza_puno",
+  "RUTA_OUT": "/home/ajimenez/pobreza/pobreza_puno/data/processed"
+}
